@@ -1,0 +1,54 @@
+{
+  "easy": {
+    "reaction_time_ms": 450,
+    "aim_accuracy": 0.45,
+    "aim_jitter": 2.5,
+    "spray_control_quality": 0.3,
+    "movement_quality": 0.5,
+    "decision_delay_ms": 600,
+    "grenade_usage": 0.2,
+    "rotation_speed": 0.4,
+    "peek_aggression": 0.3,
+    "economy_efficiency": 0.5,
+    "description": "Beginner-level bot with slow reactions and poor aim"
+  },
+  "normal": {
+    "reaction_time_ms": 250,
+    "aim_accuracy": 0.65,
+    "aim_jitter": 1.2,
+    "spray_control_quality": 0.55,
+    "movement_quality": 0.7,
+    "decision_delay_ms": 300,
+    "grenade_usage": 0.5,
+    "rotation_speed": 0.65,
+    "peek_aggression": 0.55,
+    "economy_efficiency": 0.7,
+    "description": "Average player behaviour with moderate accuracy"
+  },
+  "hard": {
+    "reaction_time_ms": 150,
+    "aim_accuracy": 0.80,
+    "aim_jitter": 0.6,
+    "spray_control_quality": 0.75,
+    "movement_quality": 0.85,
+    "decision_delay_ms": 150,
+    "grenade_usage": 0.75,
+    "rotation_speed": 0.82,
+    "peek_aggression": 0.75,
+    "economy_efficiency": 0.85,
+    "description": "Experienced player with good aim and tactics"
+  },
+  "expert": {
+    "reaction_time_ms": 80,
+    "aim_accuracy": 0.95,
+    "aim_jitter": 0.2,
+    "spray_control_quality": 0.95,
+    "movement_quality": 0.97,
+    "decision_delay_ms": 60,
+    "grenade_usage": 0.95,
+    "rotation_speed": 0.95,
+    "peek_aggression": 0.90,
+    "economy_efficiency": 0.97,
+    "description": "Near-perfect play with minimal reaction time and superb spray control"
+  }
+}
