@@ -1,0 +1,108 @@
+{
+  "maps": {
+    "de_dust2": {
+      "name": "Dust II",
+      "waypoints": {
+        "ct_spawn":     [  -37,  2512, -128],
+        "t_spawn":      [ 1161, -1838, -128],
+        "a_site":       [ 1249,  2843, -128],
+        "b_site":       [ -800,  1280, -128],
+        "mid":          [  400,   600, -128],
+        "long_a":       [  900,  2300, -128],
+        "short_a":      [  700,  1800, -128],
+        "b_tunnels":    [ -500,   900, -128],
+        "catwalk":      [  200,  1500, -128],
+        "t_ramp":       [  800,  -500, -128]
+      },
+      "choke_points": [
+        "mid", "catwalk", "long_a", "b_tunnels"
+      ],
+      "bomb_sites": {
+        "a": {"plant_position": [1249, 2843, -128], "radius": 256},
+        "b": {"plant_position": [-800, 1280, -128], "radius": 256}
+      },
+      "ct_positions": ["ct_spawn", "a_site", "b_site", "mid"],
+      "t_rush_paths": {
+        "a_long": ["t_spawn", "t_ramp", "long_a", "a_site"],
+        "a_short": ["t_spawn", "catwalk", "short_a", "a_site"],
+        "b_rush":  ["t_spawn", "b_tunnels", "b_site"]
+      }
+    },
+    "de_mirage": {
+      "name": "Mirage",
+      "waypoints": {
+        "ct_spawn":   [  370,  1300, -128],
+        "t_spawn":    [-1300,  -530, -128],
+        "a_site":     [  -50,  3000, -128],
+        "b_site":     [-1750,  1250, -128],
+        "mid":        [  370,   850, -128],
+        "a_ramp":     [  200,  2200, -128],
+        "palace":     [ -700,  2400, -128],
+        "van":        [-1500,  1700, -128],
+        "window":     [  100,  1150, -128],
+        "cat":        [  700,  1500, -128]
+      },
+      "choke_points": ["mid", "window", "a_ramp", "van"],
+      "bomb_sites": {
+        "a": {"plant_position": [-50, 3000, -128], "radius": 256},
+        "b": {"plant_position": [-1750, 1250, -128], "radius": 256}
+      },
+      "ct_positions": ["ct_spawn", "a_site", "b_site", "mid"],
+      "t_rush_paths": {
+        "a_ramp":   ["t_spawn", "a_ramp", "a_site"],
+        "a_palace": ["t_spawn", "palace", "a_site"],
+        "b_van":    ["t_spawn", "van", "b_site"]
+      }
+    },
+    "de_inferno": {
+      "name": "Inferno",
+      "waypoints": {
+        "ct_spawn":   [  900,   920, -128],
+        "t_spawn":    [ -900, -1250, -128],
+        "a_site":     [ 1700,  1400, -128],
+        "b_site":     [ -800,   600, -128],
+        "mid":        [  500,   200, -128],
+        "banana":     [ -700,   100, -128],
+        "apartments": [-1500,   -50, -128],
+        "top_mid":    [  300,   700, -128],
+        "arch":       [  900,  1100, -128],
+        "pit":        [ 1800,  1100, -128]
+      },
+      "choke_points": ["banana", "apartments", "top_mid", "arch"],
+      "bomb_sites": {
+        "a": {"plant_position": [1700, 1400, -128], "radius": 256},
+        "b": {"plant_position": [-800, 600, -128], "radius": 256}
+      },
+      "ct_positions": ["ct_spawn", "a_site", "b_site", "arch"],
+      "t_rush_paths": {
+        "a_apps":   ["t_spawn", "apartments", "a_site"],
+        "b_banana": ["t_spawn", "banana", "b_site"]
+      }
+    },
+    "de_nuke": {
+      "name": "Nuke",
+      "waypoints": {
+        "ct_spawn":  [  800,  1200, -128],
+        "t_spawn":   [ -800, -1200, -128],
+        "a_site":    [  400,  1000,  0],
+        "b_site":    [  400,  1000, -512],
+        "outside":   [ -300,   400, -128],
+        "ramp":      [  100,   600, -256],
+        "silo":      [ -800,   200, -128],
+        "lobby":     [  200,   200, -128],
+        "secret":    [  600,   800, -400],
+        "roof":      [  400,  1200,  256]
+      },
+      "choke_points": ["ramp", "outside", "silo", "lobby"],
+      "bomb_sites": {
+        "a": {"plant_position": [400, 1000, 0], "radius": 256},
+        "b": {"plant_position": [400, 1000, -512], "radius": 256}
+      },
+      "ct_positions": ["ct_spawn", "a_site", "lobby"],
+      "t_rush_paths": {
+        "a_main":  ["t_spawn", "outside", "a_site"],
+        "b_ramp":  ["t_spawn", "ramp", "b_site"]
+      }
+    }
+  }
+}

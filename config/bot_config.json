@@ -1,0 +1,50 @@
+{
+  "bot": {
+    "name": "CS2Bot",
+    "team": "auto",
+    "difficulty": "normal",
+    "personality": "aggressive"
+  },
+  "gsi": {
+    "host": "127.0.0.1",
+    "port": 3000,
+    "timeout": 5,
+    "auth_token": "cs2bot_token_123"
+  },
+  "movement": {
+    "base_speed": 250,
+    "crouch_speed": 85,
+    "strafe_interval_ms": 120,
+    "bhop_enabled": true,
+    "bhop_success_rate": 0.75,
+    "smooth_factor": 0.85,
+    "peek_distance": 64
+  },
+  "combat": {
+    "reaction_time_ms": 180,
+    "aim_jitter": 0.8,
+    "spray_control": true,
+    "headshot_priority": true,
+    "engagement_range": 1500,
+    "burst_fire_threshold": 600
+  },
+  "economy": {
+    "save_threshold": 2000,
+    "full_buy_threshold": 4700,
+    "force_buy_threshold": 3100,
+    "grenade_budget": 800
+  },
+  "ai": {
+    "pathfinding_enabled": true,
+    "prediction_enabled": true,
+    "learning_enabled": true,
+    "learning_rate": 0.05,
+    "experience_decay": 0.99
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "logs/bot.log",
+    "max_bytes": 5242880,
+    "backup_count": 3
+  }
+}
